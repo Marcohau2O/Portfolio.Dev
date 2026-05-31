@@ -1,0 +1,23 @@
+body {
+    background-color: #12131c;
+    color: #e2e1ef;
+    overflow-x: hidden;
+}
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}        
+.glass-nav {
+    backdrop-filter: blur(12px);
+    background-color: rgba(18, 19, 28, 0.8);
+}
+.timeline-border {            
+    border-left: 1px solid #444656;
+} 
+.skill-tag {
+    background: rgba(187, 195, 255, 0.05);
+    border: 1px solid rgba(187, 195, 255, 0.1);
+}
+.skill-tag:hover {            
+    border-color: #bbc3ff;
+    background: rgba(187, 195, 255, 0.1);
+}

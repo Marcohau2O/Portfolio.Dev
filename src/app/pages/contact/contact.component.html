@@ -1,0 +1,123 @@
+<body class="font-body-md text-body-md">
+    <main class="relative pt-32 pb-section-gap px-guntter max-w-container-max mx-auto overflow-hidden">
+        <div class="ambient-glow top-0 -right-20"></div>
+        <div class="ambient-glow bottom-0 -left-20"></div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 lg:gap-gutter">
+            <header class="lg:col-span-12 mb-d12">
+                <h1 class="font-display text-display mb-4 text-on-surface">
+                    Construyamos algo 
+                    <span class="text-primary-container">extraordinario</span>.
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Ya sea que tengas un proyecto específico en mente o simplemente quieras saludar, mi bandeja de entrada está siempre abierta. Conectemos y creemos algo impactante.
+                </p>
+            </header>
+            <section class="lg:col-span-7">
+                <div class="bg-surface-container-low border border-outline-variant/20 rounded-xl p-8 md:p-12 shadow-black/20 shadow-xl">
+                    <form class="space-y-10" #contactForm (ngSubmit)="onSubmit(contactForm)">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                            <div class="relative">
+                                <label class="font-label-md text-label-md text-on-surface-variant block" for="name">Nombre Completo</label>
+                                <input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary-container transition-all duration-300 outline-none text-on-surface input-glow" id="name" name="name" placeholder="Nombre" required type="text">
+                            </div>
+                            <div class="relative">
+                                <label class="font-label-md text-label-md text-on-surface-variant mb-2 block" for="email">Correo electronico</label>
+                                <input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary-container transition-all duration-300 outline-none text-on-surface input-glow" id="email" name="email" placeholder="gmail@example.com" required="" type="email"/>
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <label class="font-label-md text-label-md text-on-surface-variant mb-2 block" for="subject">Sujeto</label>
+                            <input class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary-container transition-all duration-300 outline-none text-on-surface input-glow" id="subject" name="subject" placeholder="Project Inquiry" required="" type="text"/>
+                        </div>
+                        <div class="relative">
+                            <label class="font-label-md text-label-md text-on-surface-variant mb-2 block" for="message">Mensaje</label>
+                            <textarea class="w-full bg-transparent border-0 border-b border-outline-variant py-3 px-0 focus:ring-0 focus:border-primary-container transition-all duration-300 outline-none text-on-surface resize-none input-glow" id="message" name="message" placeholder="Tell me about your vision..." required="" rows="5"></textarea>
+                        </div>
+                        <button class="w-full md:w-auto bg-primary-container text-on-primary-container px-10 py-4 rounded-lg font-headline-md text-headline-md flex items-center justify-center gap-3 hover:scale-102 hover:shadow-lg hover:shadow-primary-container/20 transition-all duration-300 active:scale-95" type="submit" [disabled]="isSubmitting" [class.opacity-70]="isSubmitting">
+                            @if(isSubmitting) {
+                                Enviando...
+                                <span class="material-symbols-outlined animate-spin">
+                                    sync
+                                </span>
+                            }
+                            @else if(isSuccess) {
+                                ¡Mensaje enviado!
+                                <span class="material-symbols-outlined">
+                                    check_circle
+                                </span>
+                            }
+                            @else {
+                                Enviar mensaje
+                                <span class="material-symbols-outlined">
+                                    send
+                                </span>
+                            }
+                        </button>
+                    </form>
+                </div>
+            </section>
+            <aside class="lg:col-span-5 flex flex-col gap-8">
+                <div class="grid grid-cols-1 gap-6">
+                    <div class="bg-surface-container border border-outline-variant/10 p-6 rounded-xl group hover:border-primary-container/40 transition-all duration-500">
+                        <div class="flex items-center gap-4 mb-3">
+                            <div class="w-12 h-12 rounded-lg bg-primary-container/10 flex items-center justify-center text-primary-container">
+                                <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md">Correo electronico</h3>
+                        </div>
+                        <p class="text-on-surface-variant">
+                            Haupech2@gmail.com
+                        </p>
+                    </div>
+                    <div class="bg-surface-container border border-outline-variant/10 p-6 rounded-xl group hover:border-primary-container/40 transition-all duration-500">
+                        <div class="flex items-center gap-4 mb-3">
+                            <div class="w-12 h-12 rounded-lg bg-secondary-container/10 flex items-center justify-center text-secondary">
+                                <span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md">Oficina</h3>
+                        </div>
+                        <p class="text-on-surface-variant">
+                            Cancun, Quintana Roo, Mexico — Control Remoto
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-surface-container-highest/30 border border-outline-variant/20 p-8 rounded-xl h-full">
+                    <h3 class="font-headline-md text-headline-md mb-8">Follow</h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <a class="flex flex-col items-center justify-center p-6 bg-surface-container rounded-lg border border-outline-variant/10 hover:border-primary transition-all duration-300 group" href="#">
+                            <span class="material-symbols-outlined text-4xl mb-2 text-on-surface-variant group-hover:text-primary" data-icon="code">code</span>
+                            <span class="font-label-md text-label-md">GitHub</span>
+                        </a>
+                        <a class="flex flex-col items-center justify-center p-6 bg-surface-container rounded-lg border border-outline-variant/10 hover:border-primary transition-all duration-300 group" href="#">
+                            <span class="material-symbols-outlined text-4xl mb-2 text-on-surface-variant group-hover:text-primary" data-icon="share">share</span>
+                            <span class="font-label-md text-label-md">LinkedIn</span>
+                        </a>
+                        <a class="flex flex-col items-center justify-center p-6 bg-surface-container rounded-lg border border-outline-variant/10 hover:border-primary transition-all duration-300 group" href="#">
+                            <span class="material-symbols-outlined text-4xl mb-2 text-on-surface-variant group-hover:text-primary" data-icon="public">public</span>
+                            <span class="font-label-md text-label-md">Twitter</span>
+                        </a>
+                        <a class="flex flex-col items-center justify-center p-6 bg-surface-container rounded-lg border border-outline-variant/10 hover:border-primary transition-all duration-300 group" href="#">
+                            <span class="material-symbols-outlined text-4xl mb-2 text-on-surface-variant group-hover:text-primary" data-icon="public">public</span>
+                            <span class="font-label-md text-label-md">Facebook</span>
+                        </a>
+                    </div>
+                    <div class="mt-12 p-6 bg-tertiary-container/10 border border-tertiary-container/20 rounded-lg">
+                        <p class="font-label-md text-label-md text-tertiary mb-2 uppercase tracking-widest">Estatus actual</p>
+                        <div class="flex items-center gap-3">
+                            <span class="flex h-3 w-3 relative">
+                                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-3 w-3 bg-primary-container"></span>
+                            </span>
+                            <p class="font-body-md text-body-md text-on-surface">Disponible. 2026.</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <section class="w-full px-gutter max-w-container-max mx-auto mb-section-gap">
+        <div class="w-full h-[400px] rounded-2xl overflow-hidden grayscale contrast-125 opacity-70 border border-outline-variant/30 group hover:opacity-100 transition-opacity duration-700 cursor-crosshair">
+            <img class="w-full h-full object-cover" data-alt="A highly detailed and artistic dark-themed digital map of a modern metropolitan city grid at night. The aesthetic is monochromatic with deep obsidian blacks and charcoal greys, featuring sharp geometric lines representing streets and infrastructure. Subtle electric blue glows illuminate key transit hubs, creating a sophisticated and technical atmosphere. The lighting is low-key and atmospheric, suggesting a futuristic urban landscape that perfectly matches a professional developer portfolio." data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb02uNdZMYFajzku02poWmXEUCYWWAm6dEGxU35-_dHebpb6sNC2jNeCHb7Gm6Fir8TiYxFiAT06JonHgigPW5WPP9Gdg1bQ-Gud9z12GYKJrSd6KpKaQMVmQFds99fQLR1vIrox4j3o8xrHGufxziHCVJ5P5gTCr6TlqAVzBOLyh5WNZpYwInC7saKjKw3qKMnnoUTM-3ri0-H5cKnmLAnMDR3YEhTEluCyfUajNkPzxRIyZnaCT1-d_vfWQ6JdjPwLGOQzrTDZc"/>
+        </div>
+    </section>
+</body>

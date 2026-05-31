@@ -1,0 +1,151 @@
+<body class="antialiased">
+    <main class="pt-32 pb-section-gap">
+        <div class="max-w-container-max mx-auto px-gutter">
+            <header class="mb-element-gap md:mb-24">
+                <h1 class="font-display text-display mb-6 md:text-display text-display-mobile">Trabajos seleccionadas</h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Una colección de experiencias digitales que se centran en un código limpio, una precisión estética y una arquitectura centrada en el usuario. 
+                </p>
+            </header>
+            <div class="flex flex-wrap gap-8 mb-16 border-b border-outline-variant/20 pb-4">
+                <button
+                    (click)="setFilter('all')"
+                    [ngClass]="{
+                    'text-primary border-primary': activeFilter === 'all',
+                    'text-on-surface-variant border-transparent': activeFilter !== 'all'
+                    }"
+                    class="font-label-md text-label-md uppercase tracking-widest transition-all pb-4 border-b-2">
+                    Todos los proyectos
+                </button>
+
+                <button
+                    (click)="setFilter('web')"
+                    [ngClass]="{
+                    'text-primary border-primary': activeFilter === 'web',
+                    'text-on-surface-variant border-transparent': activeFilter !== 'web'
+                    }"
+                    class="font-label-md text-label-md uppercase tracking-widest transition-all pb-4 border-b-2">
+                    Web Apps
+                </button>
+
+                <button
+                    (click)="setFilter('design')"
+                    [ngClass]="{
+                    'text-primary border-primary': activeFilter === 'design',
+                    'text-on-surface-variant border-transparent': activeFilter !== 'design'
+                    }"
+                    class="font-label-md text-label-md uppercase tracking-widest transition-all pb-4 border-b-2">
+                    Sistemas de diseño
+                </button>
+
+                <button
+                    (click)="setFilter('mobile')"
+                    [ngClass]="{
+                    'text-primary border-primary': activeFilter === 'mobile',
+                    'text-on-surface-variant border-transparent': activeFilter !== 'mobile'
+                    }"
+                    class="font-label-md text-label-md uppercase tracking-widest transition-all pb-4 border-b-2">
+                    Mobile
+                </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <article class="group relative flex flex-col gap-12">
+                    <div class="overflow-hidden rounded-xl bg-surface-container-low border border-outline-variant/20 aspect-video relative group cursor-pointer shadow-sm hover:shadow-black/60 transition-all duration-500">
+                        <img alt="Code on screen" class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A professional close-up shot of high-end software code displayed on a sleek, minimalist dark-mode monitor in a sophisticated creative studio. The lighting is low-key with soft electric blue glows reflecting off the screen's edge. The aesthetic is clean and obsidian, emphasizing technical precision and premium craftsmanship. Soft bokeh in the background suggests a modern, high-tech workspace environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdKRR_-wyvVawl7gqf2NBVlV6JvYCFfb0narRxjRLi1oDyHclKxsCaSlcGlnpA5OsIxGrR3mN5XK0x7rfnHSemKXztF3ujQxYKpv0x57H9i_p5o9CAciVD7u72aJubP1Y1_Rq00qS5ehtcO_KBldiUmY6wbvpoF1reQRX4RRClUxUxkZ_y3-nyZBt569GDXIZoI2imCv8CYBEn9LMGS44tlJLfseFR3RhlKtgRoTyeDaqtk-TOkZLTlwM5Q1INOd_Rg84gXMl5bfA">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <span class="bg-primary-container text-on-primary-container p-4 rounded-full">
+                                <span class="material-symbols-outlined">arrow_outward</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">React</span>
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Vue</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Dashboard</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Plataforma de visualización de datos en tiempo real para redes neuronales de negociación de alta frecuencia..</p>
+                        <a class="flex items-center gap-2 font-label-md text-label-md text-primary mt-2" href="#">
+                            Ver estudio de caso 
+                            <span class="material-symbols-outlined text-[18px]">
+                                trending_flat
+                            </span>
+                        </a>
+                    </div>
+                </article>
+                <article class="group relative flex flex-col gap-6 md:mt-12">
+                    <div class="overflow-hidden rounded-xl bg-surface-container-low border border-outline-variant/20 aspect-video relative group cursor-pointer shadow-sm hover:shadow-black/60 transition-all duration-500">
+                        <img alt="Web Design Mockup" class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A premium web design mockup displayed on multiple sleek mobile and desktop devices. The screen designs feature clean typography, generous whitespace, and a high-end minimalist aesthetic. The surrounding environment is a bright, airy studio with soft daylight and subtle reflections on the metallic surfaces of the hardware. The focus is on the seamless user experience across different screen sizes, styled with an obsidian and electric blue palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiwWb1e4JYUZyRS7fvKSBEVmuzmNjnqNKigk-5d6rZ7Fc_YwEXJE0M7Q0bgLvkBJWKho0Nth7YMcM-U9Gn3VR2tFt2ye6gRlpo0N5XCbD3ntVhmVOnVBjP50zTUDcU_Wh9iy3aaZfsew-IE45fgBzI3wKh0mVTq9HMmkImpS5N9EZ3zqkg5DO1KaEt9lsfS0GdO60lAJnxXISQRVUfmWe-aP6Oez8zwfypcSQSaN2D2oLo2OmNxg-dXevwDOcpv_rlnxj7yD1t-7g"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <span class="bg-primary-container text-on-primary-container p-4 rounded-full">
+                                <span class="material-symbols-outlined">arrow_outward</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Design System</span>
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Figma</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Obsidian UI Kit</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Un sistema de diseño multiplataforma creado para aplicaciones empresariales con modo oscuro.</p>
+                        <a class="flex items-center gap-2 font-label-md text-label-md text-primary mt-2" href="#">
+                             Ver componentes 
+                            <span class="material-symbols-outlined text-[18px]">
+                                trending_flat
+                            </span>
+                        </a>
+                    </div>
+                </article>
+                <article class="group relative flex flex-col gap-6 md:-mt-12">
+                    <div class="overflow-hidden rounded-xl bg-surface-container-low border border-outline-variant/20 aspect-video relative group cursor-pointer shadow-sm hover:shadow-black/60 transition-all duration-500">
+                        <img alt="Analytical Data" class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A minimalist data visualization interface showing complex global network connections with thin electric blue lines over a dark map of the world. The aesthetic is clean, sophisticated, and highly technical. The screen is framed in a high-key lighting environment with soft shadows, creating a premium professional look. The color palette is strictly obsidian, charcoal, and primary blue, conveying authority and technical depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxRCwyeFX1pM3AoWAOMKbaUkwst1o9I1kJxBJ_dROpmFtbjS4hX8pbcOTSDZIv9WkO2KHevucBLhtT9CyPWBuLFwu4-IGkriMOi7STSR4-8RzP2V7WGwsA24p2tfoKYftCQhyd3uaK9WO2djNjTEn5VUF5qV8bvElT5d2Mc3w5a_M9jUC5-4Ko67Ro60OvKn7t8wDEa8RZnZ6_q8RaoQ0peFsJ5eSyfvS16IvRI1Pz-zvlJlTVigEtGIjWtQu2_PkRqtm4D0XvTrY"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <span class="bg-primary-container text-on-primary-container p-4 rounded-full">
+                                <span class="material-symbols-outlined">arrow_outward</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Next.js</span>
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Python</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Analista de EtherStream</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Panel de control de transmisión de datos de baja latencia para la monitorización de redes blockchain.</p>
+                        <a class="flex items-center gap-2 font-label-md text-label-md text-primary mt-2" href="#">
+                             Explorar repositorio 
+                            <span class="material-symbols-outlined text-[18px]">
+                                trending_flat
+                            </span>
+                        </a>
+                    </div>
+                </article>
+                <article class="group relative flex flex-col gap-6">
+                    <div class="overflow-hidden rounded-xl bg-surface-container-low border border-outline-variant/20 aspect-video relative group cursor-pointer shadow-sm hover:shadow-black/60 transition-all duration-500">
+                        <img alt="Web Design Mockup" class="project-image w-full h-full object-cover transition-transform duration-700 ease-out" data-alt="A premium web design mockup displayed on multiple sleek mobile and desktop devices. The screen designs feature clean typography, generous whitespace, and a high-end minimalist aesthetic. The surrounding environment is a bright, airy studio with soft daylight and subtle reflections on the metallic surfaces of the hardware. The focus is on the seamless user experience across different screen sizes, styled with an obsidian and electric blue palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvjAx4veqxSowJ0irbPRC3yon6ePj2A--KQmpFTmjFKgbM5DmXzAxmS0kJbE41kxfopEv_7AADnNc3LswHw2znFHHkxj8-ZK7T5iws2kPmhQJqQhdI4SOSrN6AE1LopkqVCqwB3PI29wLAixQ4aWhMYkwww95JFTat2YcQ0DBTOM3p4lgGtQvclH7QRHD9MZ5UvabqeSp6cEsyg9pR6wzxvfMwx8ZEluGeUKtzP_0fRYKwPvh-QN152X9v-TG_rwvZE0ObJ9ITylo"/>
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+                            <span class="bg-primary-container text-on-primary-container p-4 rounded-full">
+                                <span class="material-symbols-outlined">arrow_outward</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="flex gap-2">
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Mobile</span>
+                            <span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-[12px] font-medium uppercase tracking-tighter">Flutter</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md text-on-surface group-hover:text-primary transition-colors">Aplicación móvil Vanguard</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Una aplicación ultrarrápida para la gestión de patrimonios con seguridad biométrica y análisis mediante inteligencia artificial.</p>
+                        <a class="flex items-center gap-2 font-label-md text-label-md text-primary mt-2" href="#">
+                             Estudio de caso de lanzamiento 
+                            <span class="material-symbols-outlined text-[18px]">
+                                trending_flat
+                            </span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+</body>
